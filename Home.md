@@ -24,6 +24,7 @@ A szoftver elkészítéséhez több eszköz előzetes beszerzésére volt szüks
 * Egy Rasberry Pi hardver
 * Lux Sensor (TSL2561)
 * Működőképes micro SD kártya (legalább 16gb, ajánlott class 10)
+* Eredeti Rasberry töltő ajánlott a működéshez
 
 ### Szükséges szoftverek
 * Python verzió jelenléte (Rasbian-on ez alapból elérhető volt)
@@ -32,16 +33,25 @@ A szoftver elkészítéséhez több eszköz előzetes beszerzésére volt szüks
 
 ### Apache telepítése
 Az Apache telepítéséhez ezek a kódok voltak szükségesek:
+
 sudo apt install apache2
+
 sudo chown -R pi:www-data /var/www/html/
+
 sudo chmod -R 770 /var/www/html/
+
 wget -O check_apache.html http://127.0.0.1 cat ./check_apache.html
-sudo chown -R pi:www-data /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/malna_csv.html
-sudo chmod -R 770 /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/malna_csv.html
+
+sudo chown -R pi:www-data /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/lux_csv.html
+
+sudo chmod -R 770 /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/lux_csv.html
+
 sudo chown -R pi:www-data /var/www/html/Diagramm/amcharts/plugins/dataloader/dataloader.min.js
 
-A programot és az adat.csv-t a /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/ mappába kell helyezni a tökéletes működéshez.
-Ezután a diagramok elérhetők a 127.0.0.1/Diagramm/amcharts/plugins/dataloader/examples/ malna_csv.html oldalon.
+A weblapot és az csv-t az adatokkal a /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/ mappába kell helyezni a tökéletes működéshez.
+
+A kész szoftver megjelenítéséhez ezt az oldalt kell megnyitni: 127.0.0.1/Diagramm/amcharts/plugins/dataloader/examples/lux_csv.html
+
 ### Felhasznált Python bővítmények
 
 * Board
