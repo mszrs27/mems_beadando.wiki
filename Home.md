@@ -28,20 +28,21 @@ A szoftver elkészítéséhez több eszköz előzetes beszerzésére volt szüks
 ### Szükséges szoftverek
 * Python verzió jelenléte (Rasbian-on ez alapból elérhető volt)
 * Visual Studio Code telepítése az eszközre
-* Regisztráció a www.plot.ly oldalon
+* Apache webszerver megléte
 
+### Apache telepítése
+Az Apache telepítéséhez ezek a kódok voltak szükségesek:
+sudo apt install apache2
+sudo chown -R pi:www-data /var/www/html/
+sudo chmod -R 770 /var/www/html/
+wget -O check_apache.html http://127.0.0.1 cat ./check_apache.html
+sudo chown -R pi:www-data /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/malna_csv.html
+sudo chmod -R 770 /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/malna_csv.html
+sudo chown -R pi:www-data /var/www/html/Diagramm/amcharts/plugins/dataloader/dataloader.min.js
+
+A programot és az adat.csv-t a /var/www/html/Diagramm/amcharts/plugins/dataloader/examples/ mappába kell helyezni a tökéletes működéshez.
+Ezután a diagramok elérhetők a 127.0.0.1/Diagramm/amcharts/plugins/dataloader/examples/ malna_csv.html oldalon.
 ### Felhasznált Python bővítmények
-* Pandas
-
-A számítógépes programozás során a Pandas egy szoftverkönyvtár, amely az adatkezeléshez és elemzéshez a Python programozási nyelvhez van írva. Különösen adatstruktúrákat és műveleteket kínál a numerikus táblák és az idősorok kezeléséhez. Ez egy szabad szoftver, amely a három záradékú BSD licenc alatt kerül kiadásra. A név a "paneladatok" kifejezésből származik, az adatállományok ökonometriai kifejezéséből, amely ugyanazon egyének több időszakra vonatkozó megfigyeléseit tartalmazza. A CSV fájlból az adatok beolvasását végzi.
-
-* Numpy
-
-A NumPy a Pythonnal végzett tudományos számítás alapvető csomagja. Egy korábbi verzió fejlesztésekor használt szoftverkönyvtár, aminek a használatára nem volt szükség, de mivel egy nagyon ismert könyvtárról van szó, ezért szükségesnek éreztük a megjelenítését a listán, használata nélkül nem sikerült volna a projekt. Hiányát végül a Pandas pótolta. 
-
-* Plotly
-
-A Plotly a grafikon megrajzolásához felelős szoftver. Nem csak egy külön szoftverkönyvtár, weboldal és különböző interaktív statisztikák vizualitásához is használható.
 
 * Board
 
