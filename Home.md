@@ -33,9 +33,15 @@ A szoftver elkészítéséhez több eszköz előzetes beszerzésére volt szüks
 ### Felhasznált Python bővítmények
 * Pandas
 
+A számítógépes programozás során a Pandas egy szoftverkönyvtár, amely az adatkezeléshez és elemzéshez a Python programozási nyelvhez van írva. Különösen adatstruktúrákat és műveleteket kínál a numerikus táblák és az idősorok kezeléséhez. Ez egy szabad szoftver, amely a három záradékú BSD licenc alatt kerül kiadásra. A név a "paneladatok" kifejezésből származik, az adatállományok ökonometriai kifejezéséből, amely ugyanazon egyének több időszakra vonatkozó megfigyeléseit tartalmazza. A CSV fájlból az adatok beolvasását végzi.
+
 * Numpy
 
+A NumPy a Pythonnal végzett tudományos számítás alapvető csomagja. Egy korábbi verzió fejlesztésekor használt szoftverkönyvtár, aminek a használatára nem volt szükség, de mivel egy nagyon ismert könyvtárról van szó, ezért szükségesnek éreztük a megjelenítését a listán, használata nélkül nem sikerült volna a projekt. Hiányát végül a Pandas pótolta. 
+
 * Plotly
+
+A Plotly a grafikon megrajzolásához felelős szoftver. Nem csak egy külön szoftverkönyvtár, weboldal és különböző interaktív statisztikák vizualitásához is használható.
 
 * Board
 
@@ -46,6 +52,8 @@ A szoftver elkészítéséhez több eszköz előzetes beszerzésére volt szüks
 * Adafruit_tsl2561
 
 * Csv
+
+A szenzor által begyűjtött adatok CSV-be való exportálását végzi.
 
 * Time
 
